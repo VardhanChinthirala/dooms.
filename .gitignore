@@ -1,0 +1,72 @@
+# ==============================================================================
+# dooms. Git Ignore Specification
+# Comprehensive exclusions for a public repository (Security & Cleanliness)
+# ==============================================================================
+
+# Environment & Secrets (Never commit credentials)
+.env
+.env.*
+!.env.example
+.secrets*
+*.pem
+*.key
+*.cer
+*.crt
+*.p12
+
+# Supabase Temporary CLI & Project Artifacts
+supabase/.temp/
+.temp/
+
+# Android & Keystore files
+**/local.properties
+local.properties
+key.properties
+**/*.keystore
+**/*.jks
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Binaries & Pre-compiled Builds (Distributed via GitHub Releases)
+*.apk
+*.aab
+/release/
+/build/
+
+# Flutter / Dart / Pub related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+
+# IDEs and Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.atom/
+.history
+.buildlog/
+migrate_working_dir/
+
+# OS Specific
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Logs & Python Bytecode
+*.log
+*.pyc
+__pycache__/
