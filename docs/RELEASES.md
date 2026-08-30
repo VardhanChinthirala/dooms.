@@ -8,7 +8,7 @@ Pre-compiled Android release binaries (`.apk` and `.aab`) are distributed direct
 
 Download the latest production release build directly from the repository's **Releases** tab:
 
-👉 **[Download Latest APK from GitHub Releases](https://github.com/VardhanChinthirala/dooms_app/releases/latest)**
+👉 **[Download Latest APK from GitHub Releases](https://github.com/VardhanChinthirala/dooms./releases/latest)**
 
 ### Available Binary Assets:
 - `dooms-v1.0.0-arm64-release.apk` (Targeted 64-bit ARM Android build — ~14 MB)
@@ -31,7 +31,7 @@ If you prefer to compile the release binary yourself:
 
 ```bash
 # Clone the repository
-git clone https://github.com/VardhanChinthirala/dooms_app.git
+git clone https://github.com/VardhanChinthirala/dooms..git
 cd dooms_app
 
 # Install Flutter dependencies
